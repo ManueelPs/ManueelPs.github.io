@@ -1,0 +1,253 @@
+/* ===== Body & Container ===== */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #93c5fd, #60a5fa);
+}
+
+.container {
+  max-width: 1100px;
+  margin: 40px auto;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+  overflow: hidden;
+}
+
+/* ===== Header ===== */
+header {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 20px;
+  background: #3b82f6;
+  color: white;
+  position: relative;
+}
+
+header > img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+}
+
+/* Contenedor circular */
+.foto-perfil {
+  width: 120px;       /* tamaño fijo del círculo */
+  height: 120px;
+  border-radius: 50%;
+  overflow: hidden;   /* recorta lo que sobresalga */
+  flex-shrink: 0;     /* evita que se deforme */
+}
+
+/* Imagen dentro */
+.foto-perfil img {
+  width: 100%;        /* se ajusta al círculo */
+  height: 100%;
+  object-fit: cover;  /* recorta para encajar sin deformarse */
+}
+
+
+header .info h1 {
+  margin: 0;
+  font-size: 1.8rem;
+}
+
+header .tecnologias-top {
+  margin-top: 10px;
+}
+
+.tecnologias-top span {
+  display: inline-block;
+  background: #dbeafe;
+  color: #1e40af;
+  padding: 6px 12px;
+  border-radius: 20px;
+  margin: 5px 5px 0 0;
+  font-size: 0.9rem;
+  transition: transform 0.3s, background 0.3s, color 0.3s, box-shadow 0.3s;
+  cursor: pointer;
+}
+
+.tecnologias-top span:hover {
+  background: #1e40af;
+  color: #ffffff;
+  transform: translateY(-5px) scale(1.1);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* ===== Contact icons ===== */
+.contact-icons {
+  margin-left: auto;
+  display: flex;
+  gap: 15px;
+}
+
+.contact-icons img {
+  width: 50px;
+  height: 50px;
+  transition: transform 0.3s, opacity 0.3s;
+  cursor: pointer;
+}
+
+.contact-icons img:hover {
+  transform: scale(1.2);
+  opacity: 0.8;
+}
+
+/* ===== Layout con columnas ===== */
+.layout {
+  display: grid;
+  grid-template-columns: 3fr 1fr;
+  gap: 20px;
+  padding: 30px;
+  align-items: start;
+  /* fuerza la alineación al inicio */
+}
+
+.col-9 {
+  background: #fff;
+  border-radius: 10px;
+  padding: 20px;
+}
+
+.col-3 {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* ===== Secciones principales ===== */
+h3 {
+  color: #2563eb;
+  border-bottom: 2px solid #2563eb;
+  display: inline-block;
+  margin-bottom: 10px;
+}
+
+.empresa {
+  margin-bottom: 30px;
+}
+
+.empresa-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.empresa-header img {
+  width: 40px;
+  height: 40px;
+  border-radius: 6px;
+}
+
+.empresa-header h4 {
+  margin: 0;
+  font-size: 1.1rem;
+  color: #1e3a8a;
+}
+
+.empresa-header p {
+  margin: 2px 0 0;
+  font-size: 0.9rem;
+  color: #555;
+}
+
+.puesto {
+  margin-left: 50px;
+  margin-bottom: 15px;
+}
+
+.puesto h5 {
+  margin: 0;
+  font-size: 1rem;
+  color: #111;
+}
+
+.puesto .fecha {
+  font-size: 0.85rem;
+  color: #666;
+  margin: 2px 0 5px;
+}
+
+.puesto .tech {
+  font-size: 0.85rem;
+  color: #2563eb;
+}
+
+/* ===== Tarjetas del sidebar ===== */
+.card {
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.card h4 {
+  margin-top: 0;
+  color: #2563eb;
+  margin-bottom: 10px;
+  border-bottom: 1px solid #dbeafe;
+  padding-bottom: 5px;
+}
+
+.card ul {
+  padding-left: 20px;
+  margin: 0;
+}
+
+.card ul li {
+  margin-bottom: 6px;
+  color: #333;
+}
+
+/* ===== Skills en formato grid ===== */
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  /* dos por fila */
+  gap: 10px;
+}
+
+.skills-grid span {
+  display: inline-block;
+  text-align: center;
+  background: #dbeafe;
+  color: #1e40af;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  transition: transform 0.3s, background 0.3s, color 0.3s, box-shadow 0.3s;
+  cursor: pointer;
+}
+
+.skills-grid span:hover {
+  background: #1e40af;
+  color: #ffffff;
+  transform: translateY(-5px) scale(1.05);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 900px) {
+  .layout {
+    grid-template-columns: 1fr;
+  }
+
+  .col-9,
+  .col-3 {
+    padding: 20px;
+  }
+
+  header {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .contact-icons {
+    margin-left: 0;
+    margin-top: 10px;
+  }
+}
